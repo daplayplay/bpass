@@ -1,0 +1,298 @@
+# Конфигурация BattlePass31 для Paper 1.21.11
+battle-pass:
+  duration-days: 31
+  start-time: "2026-12-01T00:00:00+02:00"
+  allow-claim-after-end: false
+
+storage:
+  sqlite-file: "battlepass.db"
+
+gui:
+  title: "<gradient:#00d2ff:#3a7bd5>Battle Pass</gradient> <dark_gray>| <gray>День <white>%current_day%/31"
+  admin-title: "<red>Battle Pass Admin <dark_gray>| <gray>%target%"
+  size: 54
+  info-slot: 40
+  close-slot: 49
+  filler-material: GRAY_STAINED_GLASS_PANE
+  claimed-material: LIME_STAINED_GLASS_PANE
+  locked-material: RED_STAINED_GLASS_PANE
+  expired-material: BLACK_STAINED_GLASS_PANE
+  info-item:
+    material: CLOCK
+    name: "<gold>Прогресс Battle Pass"
+    lore:
+      - "<gray>Текущий день: <white>%current_day% <gray>/ <white>31"
+      - "<gray>Забрано наград: <green>%claimed_count% <gray>/ <white>31"
+      - "<gray>До конца сезона: <yellow>%time_left%"
+
+sounds:
+  open-gui: "UI_BUTTON_CLICK"
+  claim-success: "ENTITY_PLAYER_LEVELUP"
+  claim-error: "ENTITY_VILLAGER_NO"
+  admin-action: "BLOCK_NOTE_BLOCK_PLING"
+
+messages:
+  prefix: "<gradient:#00d2ff:#3a7bd5>[BattlePass]</gradient> "
+  no-permission: "<red>У вас недостаточно прав для выполнения этой команды."
+  player-only: "<red>Эту команду может выполнить только игрок."
+  reloaded: "<green>Конфигурация BattlePass успешно перезагружена."
+  not-started: "<yellow>Battle Pass ещё не начался. Старт: <white>%start_time%"
+  season-ended: "<red>Сезон Battle Pass завершён. Получение наград недоступно."
+  invalid-day: "<red>Укажите корректный день от <white>1 <red>до <white>31<red>."
+  day-locked: "<red>День <white>%day% <red>ещё не наступил. Текущий день: <white>%current_day%<red>."
+  already-claimed: "<yellow>Вы уже получили награду за день <white>%day%<yellow>."
+  inventory-full: "<red>Освободите место в инвентаре перед получением награды!"
+  claimed-success: "<green>Вы получили награду за день <white>%day%<green>!"
+  admin-usage: "<yellow>Использование: /bpass admin <игрок>"
+  admin-reset-success: "<green>Сброшен прогресс игрока <white>%target% <green>за день <white>%day%<green>."
+  admin-grant-success: "<green>Выдана награда игроку <white>%target% <green>за день <white>%day%<green>."
+
+rewards:
+  1:
+    material: STONE_SWORD
+    amount: 1
+    name: "<gray>Начальный клинок"
+    lore:
+      - "<gray>Награда за день <white>1 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: ["eco give %player% 100"]
+  2:
+    material: BREAD
+    amount: 16
+    name: "<gold>Свежий хлеб"
+    lore:
+      - "<gray>Награда за день <white>2 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  3:
+    material: IRON_INGOT
+    amount: 12
+    name: "<white>Железный слиток"
+    lore:
+      - "<gray>Награда за день <white>3 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  4:
+    material: TORCH
+    amount: 32
+    name: "<yellow>Факелы исследователя"
+    lore:
+      - "<gray>Награда за день <white>4 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  5:
+    material: OAK_LOG
+    amount: 32
+    name: "<green>Отборный дуб"
+    lore:
+      - "<gray>Награда за день <white>5 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  6:
+    material: LEATHER_BOOTS
+    amount: 1
+    name: "<gold>Походные сапоги"
+    lore:
+      - "<gray>Награда за день <white>6 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  7:
+    material: COOKED_BEEF
+    amount: 16
+    name: "<red>Стейки путешественника"
+    lore:
+      - "<gray>Награда за день <white>7 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  8:
+    material: EMERALD
+    amount: 4
+    name: "<green>Изумруд торговца"
+    lore:
+      - "<gray>Награда за день <white>8 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  9:
+    material: EXPERIENCE_BOTTLE
+    amount: 16
+    name: "<aqua>Пузырьки опыта"
+    lore:
+      - "<gray>Награда за день <white>9 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  10:
+    material: IRON_PICKAXE
+    amount: 1
+    name: "<white>Надёжная кирка"
+    lore:
+      - "<gray>Награда за день <white>10 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  11:
+    material: GOLDEN_APPLE
+    amount: 3
+    name: "<gold>Золотое яблоко"
+    lore:
+      - "<gray>Награда за день <white>11 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  12:
+    material: LAPIS_LAZULI
+    amount: 24
+    name: "<blue>Лазурит"
+    lore:
+      - "<gray>Награда за день <white>12 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  13:
+    material: ARROW
+    amount: 64
+    name: "<gray>Колчан стрел"
+    lore:
+      - "<gray>Награда за день <white>13 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  14:
+    material: ENDER_PEARL
+    amount: 4
+    name: "<dark_purple>Жемчуг Края"
+    lore:
+      - "<gray>Награда за день <white>14 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  15:
+    material: DIAMOND
+    amount: 2
+    name: "<aqua>Алмаз"
+    lore:
+      - "<gray>Награда за день <white>15 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  16:
+    material: SHIELD
+    amount: 1
+    name: "<white>Укреплённый щит"
+    lore:
+      - "<gray>Награда за день <white>16 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: ["eco give %player% 500"]
+  17:
+    material: BOOKSHELF
+    amount: 4
+    name: "<gold>Книжные полки"
+    lore:
+      - "<gray>Награда за день <white>17 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  18:
+    material: REDSTONE
+    amount: 32
+    name: "<red>Красная пыль"
+    lore:
+      - "<gray>Награда за день <white>18 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  19:
+    material: GLOWSTONE_DUST
+    amount: 24
+    name: "<yellow>Светопыль"
+    lore:
+      - "<gray>Награда за день <white>19 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  20:
+    material: IRON_CHESTPLATE
+    amount: 1
+    name: "<white>Нагрудник стража"
+    lore:
+      - "<gray>Награда за день <white>20 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  21:
+    material: AMETHYST_SHARD
+    amount: 16
+    name: "<light_purple>Кристаллы аметиста"
+    lore:
+      - "<gray>Награда за день <white>21 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  22:
+    material: CAKE
+    amount: 2
+    name: "<pink>Праздничный торт"
+    lore:
+      - "<gray>Награда за день <white>22 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  23:
+    material: DIAMOND_PICKAXE
+    amount: 1
+    name: "<aqua>Алмазная кирка"
+    lore:
+      - "<gray>Награда за день <white>23 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  24:
+    material: NAME_TAG
+    amount: 2
+    name: "<yellow>Бирка"
+    lore:
+      - "<gray>Награда за день <white>24 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  25:
+    material: EMERALD_BLOCK
+    amount: 2
+    name: "<green>Блок изумруда"
+    lore:
+      - "<gray>Награда за день <white>25 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: ["eco give %player% 1500"]
+  26:
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 1
+    name: "<gradient:#ffd700:#ff8c00>Зачарованное яблоко</gradient>"
+    lore:
+      - "<gray>Награда за день <white>26 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  27:
+    material: DIAMOND_SWORD
+    amount: 1
+    name: "<aqua>Алмазный меч"
+    lore:
+      - "<gray>Награда за день <white>27 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  28:
+    material: TOTEM_OF_UNDYING
+    amount: 1
+    name: "<gold>Тотем бессмертия"
+    lore:
+      - "<gray>Награда за день <white>28 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  29:
+    material: NETHERITE_SCRAP
+    amount: 2
+    name: "<dark_gray>Незеритовый лом"
+    lore:
+      - "<gray>Награда за день <white>29 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: []
+  30:
+    material: NETHERITE_INGOT
+    amount: 1
+    name: "<gradient:#434343:#a0a0a0>Незеритовый слиток</gradient>"
+    lore:
+      - "<gray>Награда за день <white>30 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: ["eco give %player% 5000"]
+  31:
+    material: ELYTRA
+    amount: 1
+    name: "<gradient:#7f00ff:#e100ff>Наградные элитры</gradient>"
+    lore:
+      - "<gray>Награда за день <white>31 <gray>из <white>31"
+      - "<dark_gray>Уникальная награда сезона"
+    commands: ["broadcast <gradient:#7f00ff:#e100ff>[BattlePass]</gradient> <white>%player% завершил 31-дневный Battle Pass!"]

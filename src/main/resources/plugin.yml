@@ -1,0 +1,23 @@
+name: BattlePass31
+version: '1.0.0'
+main: com.example.battlepass.BattlePassPlugin
+api-version: '1.21'
+author: BattlePassTeam
+description: 31-day Battle Pass plugin for Paper 1.21.11 with SQLite storage and anti-dupe protection.
+
+commands:
+  bpass:
+    description: Battle Pass main command
+    usage: /bpass [open|claim <day>|reload|admin]
+    aliases: [bp, battlepass]
+
+permissions:
+  battlepass.use:
+    description: Allows opening Battle Pass GUI and claiming rewards
+    default: true
+  battlepass.reload:
+    description: Allows reloading Battle Pass configuration
+    default: op
+  battlepass.admin:
+    description: Allows opening Battle Pass admin GUI and managing claims
+    default: op
